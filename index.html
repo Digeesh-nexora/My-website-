@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Paper Roll Business</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Paper Roll Management</h1>
+
+<div class="card">
+<h2>Add Customer</h2>
+
+<input id="name" placeholder="Customer Name">
+<input id="phone" placeholder="Phone Number">
+
+<button onclick="addCustomer()">Add Customer</button>
+</div>
+
+<div class="card">
+<h2>New Delivery</h2>
+
+<select id="customerList"></select>
+
+<input id="kg" type="number" placeholder="KG">
+<input id="rate" type="number" placeholder="Rate">
+
+<button onclick="saveDelivery()">Save Delivery</button>
+
+</div>
+
+<div class="card">
+<h2>Customer Balances</h2>
+
+<div id="balances"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
